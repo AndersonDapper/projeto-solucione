@@ -1,0 +1,110 @@
+body{
+    background-color: #0c1014;
+    color: white;
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.main-title{
+    font-size: 42px;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 46px 0;
+}
+.header{
+    display: flex;
+    background-color:#05080a;
+    padding: 16px;  
+    justify-content: space-between;
+    align-items: center;  /*alinhamento*/
+    border-radius: 6px;
+}
+.header__logo{
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-left:16px ;
+    letter-spacing: 2px;  
+   
+}
+.header__nav ul{
+    display: flex;
+    list-style-type: none;
+    font-size: 18px;
+    gap: 16px;/*distancia entre os elementos*/  
+    
+}
+.header__nav a/*link*/{
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 6px;
+}
+.header__nav a:hover{
+    text-decoration: underline;
+    background-color: #cbe300;
+}
+a.header__nav--active{
+    background-color: #0c1014;  
+}
+.pricing{
+    display: flex;
+    gap: 16px;
+    flex-grow: 1;
+    
+
+}
+.pricing-plan{/*div planos felx container*/
+    flex-grow: 1;/* indica quanto de espaço livre deve ocupar em relação aos outros intens*/
+    background-color: #1f262c;
+    padding: 26px;
+    border-radius: 6px;
+    box-shadow: 0 5px 12px 1px #cbe300;
+    display:flex;
+    flex-direction: column;
+    text-align: left;
+
+}
+.plan__title{
+    text-transform: uppercase;
+    border-bottom: 2px solid #cbe300;
+    margin-top: 0;
+    padding-bottom: 10px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+.pricing-plan p{
+    margin-top: 0;
+}
+.pricing-plan-price{
+    font-size:26px ;
+    text-align: center;
+}
+.pricing-plan__caracteristicas{/*ul lista*/
+    margin:  0 0 35px 0;
+    color: #b5b5b5;
+    padding-left: 16px;
+    line-height: 1.8;/*espaçamento entre linhas, define a altura de uma linha*/
+    flex-grow: 1;
+    display: flex;
+    flex-direction:column;
+}
+.pricing-plan__caracteristicas li::marker{
+    color:#cbe300 ;
+}
+.pricing-plan__assine{/*botao assine ja*/
+    text-decoration: none;
+    color: #0c1014;
+    background-color:#cbe300 ;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 16px 8px;
+    text-align: center;
+}
+.pricing-plan__assine:hover{
+    outline: 2px solid  #cbe300;
+    background-color: transparent;
+    color: white;
+}
